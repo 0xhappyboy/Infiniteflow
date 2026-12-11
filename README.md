@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="https://raw.githubusercontent.com/0xhappyboy/SoulCut/main/assets/logo/logo_1.png" alt="Infiniteflow Logo" width="120" height="120">
+    <img src="https://raw.githubusercontent.com/0xhappyboy/Infiniteflow/main/assets/logo/logo_1.png" alt="Infiniteflow Logo" width="120" height="120">
 </p>
 
 <h1 align="center">Infiniteflow</h1>
